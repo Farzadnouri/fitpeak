@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up / Login – FitPeak</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="visually-hidden-focusable"
+     style="position:absolute;top:-40px;left:0;background:#e8ff00;color:black;padding:8px 16px;z-index:9999;border-radius:0 0 6px 0;font-weight:700;transition:top 0.2s;"
+     onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="top-navbar" role="navigation" aria-label="Main navigation">
+    <div class="navdiv">
+      <div class="logo">
+        <a href="index.html" aria-label="FitPeak Home">FIT<span>peak</span></a>
+      </div>
+      <button class="hamburger" id="hamburger-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programs.html">Plans</a></li>
+        <li><a href="products.php">Store</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="signup.html" class="signup-btn active-link">Sign Up / Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== FORM SECTION ===== -->
+  <main id="main-content">
+    <section class="form-section" aria-label="Sign up or log in to FitPeak">
+      <div class="container">
+        <div class="form-card">
+
+          <!-- Tab Buttons -->
+          <div class="tab-buttons" role="tablist" aria-label="Sign up or login">
+            <button class="tab-btn active" data-tab="signup-panel"
+                    role="tab" aria-selected="true" aria-controls="signup-panel">
+              Create Account
+            </button>
+            <button class="tab-btn" data-tab="login-panel"
+                    role="tab" aria-selected="false" aria-controls="login-panel">
+              Log In
+            </button>
+          </div>
+
+          <!-- ===== SIGN UP PANEL ===== -->
+          <div id="signup-panel" class="tab-panel active" role="tabpanel" aria-labelledby="signup-tab">
+
+            <div id="signup-success" class="success-banner" role="alert" aria-live="polite">
+              ✅ Account created successfully! Welcome to FitPeak.
+            </div>
+
+            <form id="signup-form" novalidate aria-label="Create a new FitPeak account">
+
+              <div class="form-group">
+                <label class="form-label" for="signup-name">Full Name *</label>
+                <input type="text" id="signup-name" class="form-input"
+                       placeholder="Your full name"
+                       autocomplete="name"
+                       aria-required="true"
+                       aria-describedby="name-error" />
+                <span id="name-error" class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="signup-email">Email Address *</label>
+                <input type="email" id="signup-email" class="form-input"
+                       placeholder="you@example.com"
+                       autocomplete="email"
+                       aria-required="true"
+                       aria-describedby="email-error" />
+                <span id="email-error" class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="signup-password">Password *</label>
+                <input type="password" id="signup-password" class="form-input"
+                       placeholder="Minimum 8 characters"
+                       autocomplete="new-password"
+                       aria-required="true"
+                       aria-describedby="password-error password-hint" />
+                <span id="password-error" class="error-msg" role="alert"></span>
+                <div id="password-hint" style="font-size:0.78rem;margin-top:3px;" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="signup-confirm">Confirm Password *</label>
+                <input type="password" id="signup-confirm" class="form-input"
+                       placeholder="Re-enter your password"
+                       autocomplete="new-password"
+                       aria-required="true"
+                       aria-describedby="confirm-error" />
+                <span id="confirm-error" class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="signup-goal">Fitness Goal</label>
+                <select id="signup-goal" class="form-input" aria-label="Select your fitness goal">
+                  <option value="">Select your primary goal</option>
+                  <option value="lose">Lose Weight</option>
+                  <option value="muscle">Build Muscle</option>
+                  <option value="endurance">Improve Endurance</option>
+                  <option value="flexibility">Increase Flexibility</option>
+                  <option value="general">General Fitness</option>
+                </select>
+              </div>
+
+              <div style="margin-bottom:15px;">
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <input type="checkbox" id="signup-terms" style="accent-color:#e8ff00;width:16px;height:16px;" />
+                  <label for="signup-terms" style="color:#888;font-size:0.82rem;margin:0;">
+                    I agree to FitPeak's
+                    <a href="about.html" style="color:#e8ff00;">Terms of Service</a> and
+                    <a href="about.html" style="color:#e8ff00;">Privacy Policy</a>.
+                  </label>
+                </div>
+                <span id="terms-error" class="error-msg" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn-submit" aria-label="Create your FitPeak account">
+                Create Free Account
+              </button>
+
+              <div class="form-divider">— Already have an account? —</div>
+              <button type="button" class="btn-secondary" style="width:100%;text-align:center;cursor:pointer;background:none;border:1px solid #555;color:#aaa;padding:12px;border-radius:8px;font-family:'Poppins',sans-serif;"
+                      onclick="document.querySelector('[data-tab=login-panel]').click()">
+                Log In Instead
+              </button>
+
+            </form>
+          </div>
+
+          <!-- ===== LOGIN PANEL ===== -->
+          <div id="login-panel" class="tab-panel" role="tabpanel">
+
+            <div id="login-success" class="success-banner" role="alert" aria-live="polite">
+              ✅ Logged in successfully! Welcome back to FitPeak.
+            </div>
+
+            <form id="login-form" novalidate aria-label="Log in to your FitPeak account">
+
+              <div class="form-group">
+                <label class="form-label" for="login-email">Email Address *</label>
+                <input type="email" id="login-email" class="form-input"
+                       placeholder="you@example.com"
+                       autocomplete="email"
+                       aria-required="true"
+                       aria-describedby="login-email-error" />
+                <span id="login-email-error" class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="login-password">Password *</label>
+                <input type="password" id="login-password" class="form-input"
+                       placeholder="Your password"
+                       autocomplete="current-password"
+                       aria-required="true"
+                       aria-describedby="login-password-error" />
+                <span id="login-password-error" class="error-msg" role="alert"></span>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <input type="checkbox" id="remember-me" style="accent-color:#e8ff00;width:15px;height:15px;" />
+                  <label for="remember-me" style="color:#888;font-size:0.82rem;margin:0;">Remember me</label>
+                </div>
+                <a href="contact.html" style="color:#e8ff00;font-size:0.82rem;">Forgot password?</a>
+              </div>
+
+              <button type="submit" class="btn-submit" aria-label="Log in to FitPeak">
+                Log In
+              </button>
+
+              <div class="form-divider">— Don't have an account? —</div>
+              <button type="button" style="width:100%;text-align:center;cursor:pointer;background:none;border:1px solid #555;color:#aaa;padding:12px;border-radius:8px;font-family:'Poppins',sans-serif;"
+                      onclick="document.querySelector('[data-tab=signup-panel]').click()">
+                Create Free Account
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <p class="footer-logo">FIT<span>peak</span></p>
+          <p class="footer-ack">Empowering everyone to reach their personal peak.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Plans</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="products.php">Store</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li>📧 hello@fitpeak.com</li>
+            <li>📍 Adelaide, Australia</li>
+            <li>📞 +61 400 000 000</li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Acknowledgement</h4>
+          <p class="footer-ack">We acknowledge the Kaurna people and pay respects to Elders past, present, and emerging.</p>
+          <p class="footer-copy">&copy; 2026 FitPeak. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

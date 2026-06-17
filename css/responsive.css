@@ -1,0 +1,62 @@
+/* ===== MOBILE (max 768px) ===== */
+@media (max-width: 768px) {
+  .hamburger { display: flex; }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 60px; left: 0;
+    width: 100%;
+    background-color: #0a0a0a;
+    padding: 20px 30px;
+    gap: 12px;
+    border-bottom: 1px solid #222;
+    z-index: 9999;
+  }
+  .nav-links.open { display: flex; }
+
+  .hero-title { font-size: 2.6rem; }
+  .banner-title { font-size: 2rem; }
+  .section-title { font-size: 1.7rem; }
+  .welcome-heading { font-size: 1.7rem; }
+
+  .form-card { padding: 30px 20px; }
+  .contact-form-card, .contact-info-card { padding: 25px 20px; }
+  .db-card { padding: 20px 15px; }
+  .db-table { font-size: 0.78rem; }
+  .db-table th, .db-table td { padding: 9px 10px; }
+
+  .carousel-img { height: 220px; }
+  .team-photo { height: 300px; }
+}
+
+/* ===== TABLET (max 992px) ===== */
+@media (max-width: 992px) {
+  .hero-title { font-size: 3rem; }
+  .banner-title { font-size: 2.5rem; }
+  .plans-table { font-size: 0.82rem; }
+  .plans-table th, .plans-table td { padding: 10px 12px; }
+}
+
+/* ===== PRINT ===== */
+@media print {
+  .top-navbar, .hamburger, .hero-buttons, .sort-bar, .db-btn,
+  .access-buttons, .social-links, footer { display: none !important; }
+
+  body { color: #000 !important; background: #fff !important; padding-top: 0 !important; font-size: 12pt; }
+  .hero-section, .page-banner { background: none !important; padding: 20px !important; min-height: auto !important; }
+  .hero-title, .banner-title, .welcome-heading, .section-title,
+  .story-heading, .team-name, .db-heading { color: #000 !important; }
+  .hero-tagline, .hero-text, .welcome-para, .story-para,
+  .step-desc, .program-desc, .box-text { color: #333 !important; }
+  .step-card, .program-card, .team-card, .db-card,
+  .ack-box, .access-box, .contact-form-card, .contact-info-card { border: 1px solid #ccc !important; background: #fff !important; }
+  .step-number { color: #000 !important; }
+  .section-title span, .hero-title span, .banner-title span,
+  .welcome-heading span, .story-heading span, .logo a span,
+  .footer-logo span { color: #000 !important; }
+  .db-table th { background-color: #ccc !important; color: #000 !important; }
+  a[href]::after { content: " (" attr(href) ")"; font-size: 0.7em; color: #555; }
+  a.btn-primary::after, a.btn-secondary::after, .nav-links a::after { content: ""; }
+}

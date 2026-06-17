@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plans – FitPeak</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="visually-hidden-focusable"
+     style="position:absolute;top:-40px;left:0;background:#e8ff00;color:black;padding:8px 16px;z-index:9999;border-radius:0 0 6px 0;font-weight:700;transition:top 0.2s;"
+     onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="top-navbar" role="navigation" aria-label="Main navigation">
+    <div class="navdiv">
+      <div class="logo">
+        <a href="index.html" aria-label="FitPeak Home">FIT<span>peak</span></a>
+      </div>
+      <button class="hamburger" id="hamburger-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programs.html" class="active-link">Plans</a></li>
+        <li><a href="products.php">Store</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="signup.html" class="signup-btn">Sign Up / Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE BANNER ===== -->
+  <header class="page-banner">
+    <div class="container">
+      <h1 class="banner-title">Our <span>Plans</span></h1>
+      <p class="banner-sub">Find the membership that fits your goals and lifestyle</p>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== PLAN CARDS ===== -->
+    <section class="plans-section" aria-labelledby="plans-heading">
+      <div class="container">
+        <h2 class="section-title text-center" id="plans-heading">CHOOSE YOUR <span>PLAN</span></h2>
+        <p class="section-sub text-center">No lock-in contracts. Cancel anytime.</p>
+
+        <!-- Plan image with alt text requirement -->
+        <div class="row justify-content-center mb-5">
+          <div class="col-12 col-md-8">
+            <img src="images/plans.jpg"
+                 alt="FitPeak members working out together in a group fitness class"
+                 class="welcome-img img-fluid" />
+          </div>
+        </div>
+
+        <!-- ===== PLAN COMPARISON TABLE (Page 2 requirement: 4+ rows) ===== -->
+        <h3 class="section-title text-center mb-4">PLAN <span>COMPARISON</span></h3>
+        <div class="plans-table-wrapper mb-5" role="region" aria-label="Plan comparison table">
+          <table class="plans-table" aria-describedby="table-caption">
+            <caption id="table-caption" class="visually-hidden">
+              Comparison of FitPeak membership plans: Free, Starter, Pro, and Elite
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col">Free</th>
+                <th scope="col">Starter<br><span class="plan-price">$9<span class="plan-period">/mo</span></span></th>
+                <th scope="col" class="highlight">Pro ⭐<br><span class="plan-price" style="color:black;">$19<span class="plan-period" style="color:#333;">/mo</span></span></th>
+                <th scope="col">Elite<br><span class="plan-price">$39<span class="plan-period">/mo</span></span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Access to basic workouts</td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>Full program library (100+ workouts)</td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>Personalised meal plans</td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>1-on-1 coaching sessions</td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>Progress tracking &amp; analytics</td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>Community forum access</td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>Downloadable workout PDFs</td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>Priority email support</td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="cross" aria-label="Not included">✘</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+                <td><span class="check" aria-label="Included">✔</span></td>
+              </tr>
+              <tr>
+                <td>Store discount</td>
+                <td>0%</td>
+                <td>5%</td>
+                <td>10%</td>
+                <td>20%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="text-center mt-2">
+          <a href="signup.html" class="btn-primary">Get Started Free</a>
+          <a href="contact.html" class="btn-secondary ms-2">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW TO GET STARTED (ordered list requirement) ===== -->
+    <section style="background-color:#111;padding:70px 0;" aria-labelledby="started-heading">
+      <div class="container">
+        <div class="row align-items-start g-5">
+
+          <div class="col-12 col-md-6">
+            <h2 class="section-title" id="started-heading">HOW TO GET <span>STARTED</span></h2>
+            <p class="section-sub">Follow these simple steps to begin your fitness journey</p>
+
+            <!-- Ordered list (Page 2 requirement) -->
+            <ol style="color:#aaa;line-height:2.2;font-size:0.95rem;padding-left:20px;">
+              <li>Create your free FitPeak account at the <a href="signup.html" style="color:#e8ff00;">Sign Up page</a>.</li>
+              <li>Complete the short fitness assessment to identify your current level.</li>
+              <li>Browse the program library and select a plan that matches your goals.</li>
+              <li>Watch the introductory video and read the program overview.</li>
+              <li>Follow your weekly schedule and log each workout in the tracker.</li>
+              <li>Check in with the community forum to stay motivated and get tips.</li>
+              <li>Upgrade your plan whenever you are ready for more advanced coaching.</li>
+            </ol>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <h2 class="section-title">WHY <span>FITPEAK?</span></h2>
+            <p class="section-sub">Key benefits of training with us</p>
+
+            <!-- Unordered benefit list -->
+            <ul class="benefit-list">
+              <li>Expert-designed programs suitable for all fitness levels</li>
+              <li>No gym membership required — train anywhere</li>
+              <li>Evidence-based nutrition guidance from qualified dietitians</li>
+              <li>Supportive community of 10,000+ active members</li>
+              <li>New workouts added every week</li>
+              <li>Mobile-optimised for on-the-go training</li>
+              <li>Backed by certified coaches and sports scientists</li>
+            </ul>
+
+            <!-- External hyperlink (Page 2 requirement) -->
+            <div style="margin-top:25px;padding:20px;background:#1a1a1a;border-radius:10px;border:1px solid #2a2a2a;">
+              <p style="color:#888;font-size:0.88rem;margin-bottom:10px;">
+                Want to learn more about evidence-based fitness guidelines?
+              </p>
+              <a href="https://www.health.gov.au/topics/physical-activity/24-hour-movement-guidelines-for-all-australians"
+                 target="_blank" rel="noopener noreferrer"
+                 class="external-link"
+                 aria-label="Visit the Australian Government health website for physical activity guidelines (opens in new tab)">
+                🔗 Australian Government – Physical Activity Guidelines ↗
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BMI CALCULATOR (JavaScript interactivity) ===== -->
+    <section style="background-color:#0a0a0a;padding:70px 0;" aria-labelledby="bmi-heading">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-6">
+            <div class="db-card" role="region" aria-labelledby="bmi-heading">
+              <h2 class="section-title text-center mb-2" id="bmi-heading">BMI <span>CALCULATOR</span></h2>
+              <p class="section-sub text-center">Find out which plan is right for your fitness goals</p>
+
+              <div class="form-group">
+                <label class="form-label" for="bmi-weight">Weight (kg)</label>
+                <input type="number" id="bmi-weight" class="db-input" placeholder="e.g. 75" min="1" max="300" aria-label="Enter your weight in kilograms" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="bmi-height">Height (cm)</label>
+                <input type="number" id="bmi-height" class="db-input" placeholder="e.g. 175" min="50" max="250" aria-label="Enter your height in centimetres" />
+              </div>
+              <button class="btn-submit" id="calc-bmi" type="button" aria-label="Calculate BMI">Calculate BMI</button>
+              <p id="bmi-result" style="margin-top:15px;font-size:1rem;text-align:center;" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <p class="footer-logo">FIT<span>peak</span></p>
+          <p class="footer-ack">Empowering everyone to reach their personal peak.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Plans</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="products.php">Store</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li>📧 hello@fitpeak.com</li>
+            <li>📍 Adelaide, Australia</li>
+            <li>📞 +61 400 000 000</li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Acknowledgement</h4>
+          <p class="footer-ack">We acknowledge the Kaurna people and pay respects to Elders past, present, and emerging.</p>
+          <p class="footer-copy">&copy; 2026 FitPeak. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

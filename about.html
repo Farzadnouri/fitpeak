@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us – FitPeak</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ===== SKIP TO MAIN CONTENT (keyboard accessibility) ===== -->
+  <a href="#main-content" class="visually-hidden-focusable"
+     style="position:absolute;top:-40px;left:0;background:#e8ff00;color:black;padding:8px 16px;z-index:9999;border-radius:0 0 6px 0;font-weight:700;transition:top 0.2s;"
+     onfocus="this.style.top='0'" onblur="this.style.top='-40px'">
+    Skip to main content
+  </a>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="top-navbar" role="navigation" aria-label="Main navigation">
+    <div class="navdiv">
+      <div class="logo">
+        <a href="index.html" aria-label="FitPeak Home">FIT<span>peak</span></a>
+      </div>
+      <button class="hamburger" id="hamburger-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="menubar">
+        <li role="none"><a href="index.html"    role="menuitem">Home</a></li>
+        <li role="none"><a href="programs.html" role="menuitem">Plans</a></li>
+        <li role="none"><a href="products.php"  role="menuitem">Store</a></li>
+        <li role="none"><a href="contact.html"  role="menuitem">Contact</a></li>
+        <li role="none"><a href="about.html"    role="menuitem" class="active-link">About</a></li>
+        <li role="none"><a href="signup.html" class="signup-btn" role="menuitem">Sign Up / Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE BANNER ===== -->
+  <header class="page-banner">
+    <div class="container">
+      <h1 class="banner-title">About <span>FitPeak</span></h1>
+      <p class="banner-sub">Our story, our team, and our commitment to inclusive fitness</p>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ===== OUR STORY ===== -->
+    <section class="our-story-section" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-12 col-md-6">
+            <img src="images/about us.jpg"
+                 alt="Two athletes training together in a bright gym — representing FitPeak's community spirit"
+                 class="story-img img-fluid" />
+          </div>
+
+          <div class="col-12 col-md-6">
+            <h2 class="story-heading" id="story-heading">Our <span>Story</span></h2>
+            <p class="story-para">
+              FitPeak was founded in 2021 by two fitness enthusiasts who believed that quality training
+              guidance should be available to everyone — regardless of fitness level, background, or budget.
+              What started as a small blog quickly grew into a full platform serving thousands of members
+              across Australia and beyond.
+            </p>
+            <p class="story-para">
+              We are committed to creating a welcoming, inclusive environment where every individual —
+              regardless of age, gender, ethnicity, disability, or experience — feels empowered to pursue
+              their personal peak. We celebrate diversity and strive to represent our entire community
+              in everything we do.
+            </p>
+            <p class="story-para">
+              Our programs are designed with real people in mind: beginner-friendly, scientifically
+              backed, and adaptable. Whether you train at home, in a gym, or outdoors, FitPeak
+              meets you where you are.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TEAM ===== -->
+    <section class="team-section" aria-labelledby="team-heading">
+      <div class="container">
+        <h2 class="section-title text-center" id="team-heading">MEET THE <span>TEAM</span></h2>
+        <p class="section-sub text-center">The passionate people behind FitPeak</p>
+
+        <div class="row g-4 mt-2">
+
+          <div class="col-12 col-sm-6 col-md-3">
+            <div class="team-card">
+              <img src="images/Alex Riveria.jpg"
+                   alt="Alex Rivera — Head Coach and Co-Founder of FitPeak"
+                   class="team-photo"
+                   style="width:100%;height:360px;object-fit:contain;background-color:#1a1a1a;" />
+              <div class="team-body">
+                <h3 class="team-name">Alex Rivera</h3>
+                <p class="team-role">Head Coach &amp; Co-Founder</p>
+                <p style="color:#888;font-size:0.82rem;margin-top:10px;">
+                  Certified personal trainer with 10+ years of experience in strength and conditioning.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3">
+            <div class="team-card">
+              <img src="images/jordan kim.jpg"
+                   alt="Jordan Kim — Nutrition Specialist at FitPeak"
+                   class="team-photo"
+                   style="width:100%;height:360px;object-fit:contain;background-color:#1a1a1a;" />
+              <div class="team-body">
+                <h3 class="team-name">Jordan Kim</h3>
+                <p class="team-role">Nutrition Specialist</p>
+                <p style="color:#888;font-size:0.82rem;margin-top:10px;">
+                  Sports dietitian helping members fuel performance with evidence-based meal plans.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3">
+            <div class="team-card">
+              <img src="images/sam torress.jpg"
+                   alt="Sam Torres — Yoga and Recovery Coach at FitPeak"
+                   class="team-photo"
+                   style="width:100%;height:360px;object-fit:contain;background-color:#1a1a1a;" />
+              <div class="team-body">
+                <h3 class="team-name">Sam Torres</h3>
+                <p class="team-role">Yoga &amp; Recovery Coach</p>
+                <p style="color:#888;font-size:0.82rem;margin-top:10px;">
+                  Certified yoga instructor specialising in mobility, mindfulness, and injury prevention.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3">
+            <div class="team-card">
+              <img src="images/casey.jpg"
+                   alt="Casey Nguyen — Community Manager at FitPeak"
+                   class="team-photo"
+                   style="width:100%;height:360px;object-fit:contain;background-color:#1a1a1a;" />
+              <div class="team-body">
+                <h3 class="team-name">Casey Nguyen</h3>
+                <p class="team-role">Community Manager</p>
+                <p style="color:#888;font-size:0.82rem;margin-top:10px;">
+                  Keeps our member community connected, supported, and motivated every day.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACKNOWLEDGEMENT OF COUNTRY + ACCESSIBILITY ===== -->
+    <section class="ack-access-section" aria-labelledby="ack-access-heading">
+      <div class="container">
+        <h2 class="section-title text-center mb-4" id="ack-access-heading">
+          OUR <span>COMMITMENTS</span>
+        </h2>
+
+        <div class="row g-4">
+
+          <!-- Acknowledgement of Country -->
+          <div class="col-12 col-md-6">
+            <div class="ack-box" role="region" aria-label="Acknowledgement of Country">
+              <h3 class="box-heading">🌏 Acknowledgement of Country</h3>
+              <p class="box-text">
+                FitPeak acknowledges the Traditional Custodians of the lands on which we operate —
+                the Kaurna people of the Adelaide Plains — and pays respect to Elders past, present,
+                and emerging. We recognise their deep, continuing connection to land, water, and community.
+              </p>
+              <p class="box-text">
+                We acknowledge that sovereignty was never ceded. FitPeak is committed to supporting
+                First Nations communities through inclusive programming, representation, and respectful
+                partnerships. We welcome all First Nations peoples as valued members of our community.
+              </p>
+              <p style="color:#e8ff00;font-size:0.82rem;font-style:italic;">
+                Always was, always will be Aboriginal land.
+              </p>
+            </div>
+          </div>
+
+          <!-- Accessibility Features -->
+          <div class="col-12 col-md-6">
+            <div class="access-box" role="region" aria-label="Accessibility options">
+              <h3 class="box-heading">♿ Accessibility Options</h3>
+              <p class="box-text">
+                FitPeak is designed for everyone. Use the tools below to customise your experience.
+                All pages include keyboard navigation support, descriptive alt text on images,
+                and inclusive, respectful language throughout.
+              </p>
+              <div class="access-buttons" role="group" aria-label="Accessibility controls">
+                <!-- Text-to-speech (technical accessibility #1) -->
+                <button class="access-btn" id="tts-btn" aria-label="Read page content aloud">
+                  🔊 Read Aloud
+                </button>
+                <!-- High contrast (technical accessibility #2) -->
+                <button class="access-btn" id="contrast-btn" aria-label="Toggle high contrast mode">
+                  ⚫ High Contrast
+                </button>
+                <!-- Font size increase (technical accessibility #3) -->
+                <button class="access-btn" id="font-inc" aria-label="Increase text size">
+                  A+ Larger Text
+                </button>
+                <button class="access-btn" id="font-dec" aria-label="Decrease text size">
+                  A− Normal Text
+                </button>
+              </div>
+              <p style="color:#555;font-size:0.78rem;margin-top:15px;">
+                This site supports keyboard navigation. Press <kbd style="background:#2a2a2a;color:white;padding:2px 6px;border-radius:3px;">Tab</kbd>
+                to navigate between interactive elements.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Inclusivity statement -->
+        <div class="row mt-4">
+          <div class="col-12">
+            <div style="background:#1a1a1a;border:1px solid #2a2a2a;border-radius:12px;padding:30px;border-left:4px solid #4caf50;">
+              <h3 style="font-size:1rem;font-weight:700;color:white;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;">
+                🤝 Our Inclusivity Commitment
+              </h3>
+              <p style="color:#888;font-size:0.9rem;line-height:1.8;">
+                FitPeak is a safe, respectful, and inclusive space for all people. We actively oppose
+                discrimination of any kind — including on the basis of race, gender identity, sexual
+                orientation, disability, religion, age, or body size. Our language, imagery, and
+                programming aim to reflect the diversity of the communities we serve. We continuously
+                review our content to ensure it is welcoming, accessible, and respectful to all.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT BAR / SOCIAL ===== -->
+    <section class="contact-bar-section" aria-label="Contact information">
+      <div class="container">
+        <div class="row text-center g-3">
+
+          <div class="col-6 col-md-3">
+            <div class="contact-bar-item" style="border:1px solid #e8ff00;border-radius:12px;background-color:#111;padding:25px 20px;height:100%;">
+              <div class="contact-icon" aria-hidden="true">📧</div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">hello@fitpeak.com</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="contact-bar-item" style="border:1px solid #e8ff00;border-radius:12px;background-color:#111;padding:25px 20px;height:100%;">
+              <div class="contact-icon" aria-hidden="true">📍</div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Adelaide, SA, Australia</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="contact-bar-item" style="border:1px solid #e8ff00;border-radius:12px;background-color:#111;padding:25px 20px;height:100%;">
+              <div class="contact-icon" aria-hidden="true">📞</div>
+              <div class="contact-label">Phone</div>
+              <div class="contact-value">+61 400 000 000</div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="contact-bar-item" style="border:1px solid #e8ff00;border-radius:12px;background-color:#111;padding:25px 20px;height:100%;">
+              <div class="contact-icon" aria-hidden="true">🌐</div>
+              <div class="contact-label">Social Media</div>
+              <div class="social-links" style="justify-content:center;">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                   class="social-link" aria-label="FitPeak on Instagram (opens in new tab)">Instagram</a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                   class="social-link" aria-label="FitPeak on Facebook (opens in new tab)">Facebook</a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"
+                   class="social-link" aria-label="FitPeak on YouTube (opens in new tab)">YouTube</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main><!-- end #main-content -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <p class="footer-logo">FIT<span>peak</span></p>
+          <p class="footer-ack">Empowering everyone to reach their personal peak.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Plans</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="products.php">Store</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li>📧 hello@fitpeak.com</li>
+            <li>📍 Adelaide, Australia</li>
+            <li>📞 +61 400 000 000</li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Acknowledgement</h4>
+          <p class="footer-ack">
+            We acknowledge the Kaurna people, Traditional Custodians of the Adelaide Plains,
+            and pay our respects to Elders past, present, and emerging.
+          </p>
+          <p class="footer-copy">&copy; 2026 FitPeak. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

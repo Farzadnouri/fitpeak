@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitPeak – Consistency Leads You To Your Peak</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <a href="#main-content" class="visually-hidden-focusable"
+     style="position:absolute;top:-40px;left:0;background:#e8ff00;color:black;padding:8px 16px;z-index:9999;border-radius:0 0 6px 0;font-weight:700;transition:top 0.2s;"
+     onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="top-navbar" role="navigation" aria-label="Main navigation">
+    <div class="navdiv">
+      <div class="logo">
+        <a href="index.html" aria-label="FitPeak Home">FIT<span>peak</span></a>
+      </div>
+      <button class="hamburger" id="hamburger-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html" class="active-link">Home</a></li>
+        <li><a href="programs.html">Plans</a></li>
+        <li><a href="products.php">Store</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="signup.html" class="signup-btn">Sign Up / Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO / PAGE HEADER ===== -->
+  <header class="hero-section"
+          aria-label="FitPeak hero section — Consistency leads you to your peak">
+    <div class="container">
+      <h1 class="hero-title">FIT<span>peak</span></h1>
+      <p class="hero-tagline">Consistency leads you to your peak</p>
+      <p class="hero-text">
+        Your fitness journey starts here. Explore workouts, build strength,
+        and stay consistent every day.
+      </p>
+      <div class="hero-buttons">
+        <a href="signup.html" class="btn-primary">Get Started Free</a>
+        <a href="about.html"  class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+  <!-- ===== BOOTSTRAP CAROUSEL (Page 1 requirement) ===== -->
+  <section class="carousel-section" aria-label="FitPeak training photo gallery">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">TRAINING <span>GALLERY</span></h2>
+
+      <div id="fitpeakCarousel" class="carousel slide" data-bs-ride="carousel" aria-roledescription="carousel"
+           aria-label="FitPeak training gallery">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#fitpeakCarousel" data-bs-slide-to="0"
+                  class="active" aria-current="true" aria-label="Slide 1 – Strength training"></button>
+          <button type="button" data-bs-target="#fitpeakCarousel" data-bs-slide-to="1"
+                  aria-label="Slide 2 – HIIT training"></button>
+          <button type="button" data-bs-target="#fitpeakCarousel" data-bs-slide-to="2"
+                  aria-label="Slide 3 – Recovery yoga"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="images/pic1.jpg" class="d-block w-100 carousel-img"
+                 alt="Athlete performing strength training exercises — FitPeak Strength Builder program" />
+            <div class="carousel-caption d-none d-md-block">
+              <h3>Strength Builder</h3>
+              <p>12-week progressive powerlifting for all levels</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/cardio.jpg" class="d-block w-100 carousel-img"
+                 alt="Athlete in high-intensity interval training session — FitPeak Fat Burn HIIT program" />
+            <div class="carousel-caption d-none d-md-block">
+              <h3>Fat Burn HIIT</h3>
+              <p>Torch calories and boost endurance in 30 days</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/yoga-pose-july.jpg" class="d-block w-100 carousel-img"
+                 alt="Yoga and recovery session — FitPeak Yoga &amp; Recovery program" />
+            <div class="carousel-caption d-none d-md-block">
+              <h3>Yoga &amp; Recovery</h3>
+              <p>Improve flexibility and recover smarter</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#fitpeakCarousel" data-bs-slide="prev"
+                aria-label="Previous slide">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#fitpeakCarousel" data-bs-slide="next"
+                aria-label="Next slide">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WELCOME SECTION ===== -->
+  <section class="welcome-section" aria-labelledby="welcome-heading">
+    <div class="container">
+      <div class="row align-items-center g-4">
+
+        <div class="col-12 col-md-6">
+          <h2 class="welcome-heading" id="welcome-heading">Welcome to <span>FitPeak</span></h2>
+          <p class="welcome-para">
+            FitPeak is your all-in-one fitness platform designed to help you
+            reach your personal best. Whether you're just starting out or pushing
+            your limits, we have the programs, guidance, and community to support
+            your journey every step of the way.
+          </p>
+          <p class="welcome-para">
+            Our expert coaches and evidence-based programs are built for every body —
+            beginners, intermediates, and athletes alike. No gym? No problem.
+            Train at home, outdoors, or at the gym.
+          </p>
+          <div class="hero-buttons mt-3">
+            <a href="signup.html" class="btn-primary">Get Started Free</a>
+            <a href="about.html"  class="btn-secondary">Learn More</a>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <img src="images/pic1.jpg"
+               alt="Athlete training at FitPeak — building strength and endurance"
+               class="welcome-img img-fluid" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="steps-section" aria-labelledby="steps-heading">
+    <div class="container">
+      <h2 class="section-title text-center" id="steps-heading">HOW IT <span>WORKS</span></h2>
+      <p class="section-sub text-center">Four simple steps to reach your peak</p>
+
+      <div class="row g-3 mt-2">
+        <div class="col-6 col-md-3">
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">01</div>
+            <h3 class="step-title">Sign Up</h3>
+            <p class="step-desc">Create your free account in under a minute.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">02</div>
+            <h3 class="step-title">Choose Plan</h3>
+            <p class="step-desc">Pick a program that matches your goals.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">03</div>
+            <h3 class="step-title">Train</h3>
+            <p class="step-desc">Follow your plan and track your progress.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="step-card">
+            <div class="step-number" aria-hidden="true">04</div>
+            <h3 class="step-title">Results</h3>
+            <p class="step-desc">See real changes and keep pushing further.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO SECTION (Page 1 requirement) ===== -->
+  <section class="video-section py-5" aria-labelledby="video-heading">
+    <div class="container text-center">
+      <h2 class="section-title" id="video-heading">MEET <span>FITPEAK</span></h2>
+      <p class="section-sub">Our story, our mission, your peak.</p>
+      <div class="ratio ratio-16x9 mx-auto mt-4" style="max-width: 800px;">
+        <video
+          controls
+          autoplay
+          muted
+          loop
+          aria-label="FitPeak brand introduction video"
+          style="width:100%;border-radius:12px;object-fit:cover;">
+          <source src="videos/fitpeak_intro.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMS SECTION ===== -->
+  <section class="programs-section" aria-labelledby="programs-heading">
+    <div class="container">
+      <h2 class="section-title text-center" id="programs-heading">OUR <span>PROGRAMS</span></h2>
+      <p class="section-sub text-center">Find the program built for your goals</p>
+
+      <div class="row g-4 mt-2">
+
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="program-card">
+            <img src="images/pic1.jpg"
+                 alt="Strength training program — progressive powerlifting for beginners and advanced athletes"
+                 class="program-img img-fluid" />
+            <div class="program-body">
+              <h3 class="program-title">💪 Strength Builder</h3>
+              <p class="program-desc">
+                Build raw strength with our 12-week progressive powerlifting program
+                designed for all levels.
+              </p>
+              <a href="programs.html" class="btn-primary">View Program</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="program-card">
+            <img src="images/cardio.jpg"
+                 alt="Fat burn HIIT cardio program — high intensity interval training to boost endurance"
+                 class="program-img img-fluid" />
+            <div class="program-body">
+              <h3 class="program-title">🔥 Fat Burn HIIT</h3>
+              <p class="program-desc">
+                High intensity interval training to torch calories and boost
+                your endurance in just 30 days.
+              </p>
+              <a href="programs.html" class="btn-primary">View Program</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4">
+          <div class="program-card">
+            <img src="images/yoga-pose-july.jpg"
+                 alt="Yoga and recovery program — guided sessions for flexibility and injury prevention"
+                 class="program-img img-fluid" />
+            <div class="program-body">
+              <h3 class="program-title">🧘 Yoga &amp; Recovery</h3>
+              <p class="program-desc">
+                Improve flexibility, reduce soreness, and recover smarter
+                with guided yoga sessions.
+              </p>
+              <a href="programs.html" class="btn-primary">View Program</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main><!-- end #main-content -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-6 col-md-3">
+          <p class="footer-logo">FIT<span>peak</span></p>
+          <p class="footer-ack">
+            Empowering everyone to reach their personal peak through
+            fitness, nutrition, and community.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Plans</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="products.php">Store</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li>📧 hello@fitpeak.com</li>
+            <li>📍 Adelaide, Australia</li>
+            <li>📞 +61 400 000 000</li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h4 class="footer-heading">Acknowledgement</h4>
+          <p class="footer-ack">
+            We acknowledge the Traditional Custodians of the lands on which
+            FitPeak operates — the Kaurna people of the Adelaide Plains —
+            and pay our respects to Elders past, present, and emerging.
+          </p>
+          <p class="footer-copy">&copy; 2026 FitPeak. All rights reserved.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

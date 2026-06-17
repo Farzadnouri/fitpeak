@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Database credentials — copy db_connect.example.php → db_connect.php and fill in your values
+db_connect.php
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
